@@ -1,0 +1,23 @@
+messages:
+  inserted: "&aТи вставив душу %mob% у спавнер!"
+  corrupted: "&cЦя душа пошкоджена."
+  no_permission: "&cУ тебе немає прав!"
+  invalid_mob: "&cНевідомий моб!"
+  gave_soul: "&aВидано %count%x душа %mob%."
+
+drop-souls: true
+drop-from-spawner: true
+spawner-crafting: true
+
+soul-drop-chance: 10.0
+
+soul-item: "GHAST_TEAR"
+
+spawner-recipe:
+  shape:
+    - "III"
+    - "INI"
+    - "III"
+  ingredients:
+    I: "IRON_BARS"
+    N: "NETHER_STAR"
