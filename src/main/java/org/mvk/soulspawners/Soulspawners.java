@@ -80,7 +80,7 @@ public class Soulspawners extends JavaPlugin implements Listener, CommandExecuto
     private ItemStack createSoul(EntityType type, int amount) {
         ItemStack soul = new ItemStack(soulItem, amount);
         ItemMeta meta = soul.getItemMeta();
-        meta.setDisplayName(ChatColor.LIGHT_PURPLE + "Душа " + type.name());
+        meta.setDisplayName(ChatColor.LIGHT_PURPLE + type.name() + " soul");
         meta.getPersistentDataContainer().set(soulKey, PersistentDataType.STRING, type.name());
         soul.setItemMeta(meta);
         return soul;
@@ -121,7 +121,7 @@ public class Soulspawners extends JavaPlugin implements Listener, CommandExecuto
             EntityType type = cs.getSpawnedType();
 
             if (type == null) {
-                e.getPlayer().sendMessage(ChatColor.RED + "Цей спавнер порожній і не містить моба!");
+                e.getPlayer().sendMessage(ChatColor.RED + "This spawner is empty and contains no mobs! ");
                 return;
             }
 
@@ -180,7 +180,7 @@ public class Soulspawners extends JavaPlugin implements Listener, CommandExecuto
             }
 
             if (args.length < 3) {
-                sender.sendMessage(ChatColor.RED + "Використання: /ss give <mob> <count>");
+                sender.sendMessage(ChatColor.RED + "Use: /ss give <mob> <count>");
                 return true;
             }
 
@@ -189,7 +189,7 @@ public class Soulspawners extends JavaPlugin implements Listener, CommandExecuto
             try {
                 count = Integer.parseInt(args[2]);
             } catch (NumberFormatException ex) {
-                sender.sendMessage(ChatColor.RED + "Count має бути числом!");
+                sender.sendMessage(ChatColor.RED + "Count must be number!");
                 return true;
             }
 
@@ -202,7 +202,7 @@ public class Soulspawners extends JavaPlugin implements Listener, CommandExecuto
             }
 
             if (!(sender instanceof org.bukkit.entity.Player player)) {
-                sender.sendMessage("Цю команду можна виконати тільки гравцем.");
+                sender.sendMessage("Only player can use this command.");
                 return true;
             }
 
