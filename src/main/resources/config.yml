@@ -1,9 +1,9 @@
 messages:
-  inserted: "&aТи вставив душу %mob% у спавнер!"
-  corrupted: "&cЦя душа пошкоджена."
-  no_permission: "&cУ тебе немає прав!"
-  invalid_mob: "&cНевідомий моб!"
-  gave_soul: "&aВидано %count%x душа %mob%."
+  inserted: "&aYou put %mob% soul in spawner!"
+  corrupted: "&cThis soul corrupted."
+  no_permission: "&cYou have no rights!"
+  invalid_mob: "&cUnknown mob"
+  gave_soul: "&aGive %count%x | %mob%."
 
 drop-souls: true
 drop-from-spawner: true
