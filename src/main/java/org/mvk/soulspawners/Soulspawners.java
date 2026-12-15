@@ -89,7 +89,7 @@ public class Soulspawners extends JavaPlugin implements Listener, CommandExecuto
     private ItemStack createSpawner() {
         ItemStack spawner = new ItemStack(Material.SPAWNER);
         ItemMeta meta = spawner.getItemMeta();
-        meta.setDisplayName("§fПорожній Спавнер");
+        meta.setDisplayName("§fEmpty Spawner");
         spawner.setItemMeta(meta);
         return spawner;
     }
@@ -218,7 +218,7 @@ public class Soulspawners extends JavaPlugin implements Listener, CommandExecuto
             }
 
             loadConfig();
-            sender.sendMessage(ChatColor.GREEN + "SoulSpawners: Конфігурацію перезавантажено!");
+            sender.sendMessage(ChatColor.GREEN + "SoulSpawners: Configuration reloaded!");
             return true;
         }
 
