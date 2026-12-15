@@ -9,8 +9,8 @@ commands:
     permission: soulspawner.use
 permissions:
   soulspawner.use:
-    description: Використовувати команду ss
+    description: Use the /ss command
     default: true
   soulspawner.give:
-    description: Можливість видавати душі мобів
+    description: Give mob souls to yourself
     default: op
